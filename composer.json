@@ -1,0 +1,9 @@
+{
+    "require": {
+        "google/apiclient": "^2.18",
+        "firebase/php-jwt": "^6.11",
+        "doctrine/dbal": "^4.2",
+        "doctrine/orm": "^3.4",
+        "symfony/cache": "^7.3"
+    }
+}
